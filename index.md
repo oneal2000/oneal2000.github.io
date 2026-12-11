@@ -121,12 +121,39 @@ The titles of my first-author papers are in bold (excluding co-first where the r
 - **Decoupling Knowledge and Task Subspaces for Composable Parametric Retrieval Augmented Generation**<br/>**Weihang Su**, Hanwen Zhang, Qingyao Ai, Yiqun Liu<br/>(Long Paper) [Paper](https://arxiv.org/abs/2604.26768)
 
 
+## Year 2027
+
+- From Answer to Think: Multidimensional Supervision of the Reasoning Process for Large Language Models<br/>
+Beining Wang, **Weihang Su**, Hongtao Tian, Tao Yang, Yujia Zhou, Ting Yao, Qingyao Ai, Yiqun Liu<br/>
+**EACL 2027 Findings** [Paper](https://arxiv.org/abs/2510.11457)
+
+- Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories<br/>
+Hexi Wang, Yujia Zhou, Bangde Du, **Weihang Su**, Xinyuan Cao, Qingyi Pan, Qingyao Ai, Yueyue Wu, Min Zhang, Yiqun Liu<br/>
+**AAAI 2027 Main Technical Track (CCF-A, THU-A)** [Paper](https://arxiv.org/abs/2608.19621)
+
+- Composable Parametric Demographic Injection for Values Survey Simulation<br/>
+Xinyuan Cao, Qingyi Pan, Bangde Du, Yujia Zhou, Hexi Wang, **Weihang Su**, Yiqun Liu, Yueyue Wu, Min Zhang, Qingyao Ai<br/>
+**AAAI 2027 Main Technical Track (CCF-A, THU-A)** [Paper](https://arxiv.org/abs/2610.23867)
+
+- MetaSyn: A Benchmark for LLM Agents on Meta-Analysis Articles from Nature Portfolio<br/>
+Anzhe Xie, **Weihang Su**, Yujia Zhou, Yiqun Liu, Min Zhang, Qingyao Ai<br/>
+**KDD 2027 Datasets and Benchmarks Track (CCF-A, THU-A)** [Paper](https://arxiv.org/abs/2606.17041)
+
 
 
 
 ## Year 2026
 
 
+
+- LexSkill: A Systematic Chinese Legal Skill Framework with High-Quality Annotations and an Execution Harness<br/>
+Hu YiRan, Rongxin Cheng, Haitao Li, Wenbo Lv, Xin Meng, Qingjing Chen, Huanghai Liu, Jing Xu, Fuheng Jiang, Xuanhang Wu, Xinyu Wang, Chong Wang, **Weihang Su**, Zibing Que, Yun Liu, Weixing Shen, Qingyao Ai, Charles L. A. Clarke<br/>
+**CIKM 2026 (CCF-B, THU-A)** [Paper](https://doi.org/10.1145/3799682.3840212)
+
+- Reinforcement Learning to Rank Using Coarse-grained Rewards<br/>
+Yiteng Tu, Zhichao Xu, Tao Yang, **Weihang Su**, Yujia Zhou, Yiqun Liu, Qingyao Ai<br/>
+ACM Transactions on Information Systems<br/>
+**TOIS 2026 (CCF-A, THU-A)** [Paper](https://doi.org/10.1145/3862850)
 
 
 - **Retrievable Gradients: Continual Post-Training Without Cumulative Weight Drift**<br/>**Weihang Su**, Jiacheng Kang, Jingyan Xu, Jianming Long, Qingyao Ai, Hanwen Zhang, Bangde Du, Xinyuan Cao, Min Zhang, Yiqun Liu<br/>**EMNLP 2026 Main (Long, CCF-B, THU-A)** [Paper](https://arxiv.org/abs/2606.15734)  [Code](https://github.com/oneal2000/ReGrad/)
