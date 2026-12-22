@@ -7,8 +7,6 @@ During the early stage of my PhD, I explored a broad range of research problems 
 
 Since 2025, my research has gradually converged on a unified long-term agenda: **How can foundation models and agents continuously learn from their experience after deployment, and progressively improve their knowledge, skills, and behavior over time?**
 
-I am particularly interested in **self-evolving agents** that operate over extremely long horizons — from hours and days to potentially weeks or months. Such agents must not only complete complex tasks across long sequences of interactions, but also **remember what has happened, accumulate reusable experience, acquire new skills, and improve through the process itself**.
-
 Towards this goal, my recent work explores mechanisms for persistent learning and capability acquisition beyond a single context window, including agent memory, reusable skills, parametric capability learning, and retrievable model updates. I am interested in how agents decide what to remember, what to retrieve, what to internalize, and what to learn from their trajectories, while continually adapting without catastrophic forgetting.
 
 I am also highly passionate about mentoring undergraduate students. I have had the privilege of collaborating with many talented undergraduates, and together we have co-authored papers at premier conferences and journals such as ACL, SIGIR, EMNLP, TOIS, AAAI, and The Web Conference.
@@ -37,45 +35,18 @@ If you are interested in agentic AI, skill learning, or retrieval-augmented agen
 
 # News
 
-- My first-authored Long Paper [Retrievable Gradients](https://arxiv.org/abs/2606.15734) has been accepted at EMNLP 2026 Main Conference! Probably the most fun and creative piece of work in my PhD so far. Welcome to check it out!
-- My first-authored Long Paper [Skill Retrieval Augmentation](https://arxiv.org/abs/2604.245948) has been accepted at the Findings of EMNLP 2026! 
-- Our Long Paper [Multi-Field Tool Retrieval](https://arxiv.org/abs/2602.05366) has been accepted at EMNLP 2026 Main Conference! Congratulations to Yichen!
-- Our Long Paper [LongJudgeBench](https://arxiv.org/abs/2606.01629) has been accepted at EMNLP 2026 Main Conference! Congratulations to Junjie!
-- Our Paper [MemoryBench](https://arxiv.org/abs/2510.17281) has been selected for **Spotlight** at ICML 2026! 
-- My first-authored Long Paper [SurGE](https://arxiv.org/abs/2508.15658) has been accepted at SIGIR 2026! 
-- My first-authored Short Paper [Judge-R1]() has been accepted at SIGIR 2026! 
-- Our Perspective Paper [Analytical Search](https://arxiv.org/abs/2602.11581) has been accepted at SIGIR 2026 Conference! Congratulations to Yiteng!
-- Our Paper [Equity vs. Equality](https://arxiv.org/abs/2602.00495) has been accepted at SIGIR 2026 Conference! Congratulations to Yiteng!
-- Our Paper [SimCourt](https://arxiv.org/abs/2508.17322) has been accepted at ACL 2026 Findings! Congratulations to Kaiyuan!
-- Our Paper [TwinVoice](https://arxiv.org/abs/2510.25536) has been accepted at ACL 2026 Findings! Congratulations to Bangde!
-- Our Paper [GPRF](https://arxiv.org/abs/2510.25488) has been accepted at WebConf 2026 Conference! Congratulations to Yiteng!
+
+
 - Our **SIGIR-AP 2025 tutorial** on **Dynamic and Parametric RAG** has been accepted! Welcome to join us in Xi'an, China, on December 7th! More information at: [This Webpage](https://www.researchgate.net/publication/396210825_SIGIR-AP_2025_Tutorial_Proposal_Dynamic_and_Parametric_Retrieval-Augmented_Generation) and [SIGIR-AP 2025 Official Website](https://www.sigir-ap.org/sigir-ap-2025/tutorial/index.html).
 
 
-- Our Paper [AutoPRE](https://arxiv.org/abs/2410.12265) has been accepted at AAAI 2026 Main Conference! After a long journey since June 2024, it’s finally accepted. Congratulations to Junjie!
 - Our Paper [RACE](https://arxiv.org/abs/2506.04832)  **has been selected for an Oral presentation at AAAI 2026**! Congratulations to Changyue!
-- Our Paper [EditCot](https://arxiv.org/abs/2412.17727) has been accepted at EMNLP 2025 Main Conference! 
-- Our Paper [SDE](https://arxiv.org/abs/2506.19209) has been accepted at EMNLP 2025 Main Conference! Congratulations to Yichen!
-- My first-authored Long Paper [Caseformer](https://dl.acm.org/doi/abs/10.1145/3735127) has been accepted at TOIS 2025! 
 - Our **SIGIR 2025 tutorial** on [**Dynamic and Parametric RAG**](https://sites.google.com/view/sigir2025-tutorial-dprag/home-page)  has been accepted! More information at: https://sites.google.com/view/sigir2025-tutorial-dprag/home-page
-- Our Paper [DecKER](https://aclanthology.org/2025.findings-acl.1260/), has been accepted at Findings of ACL 2025! Congratulations to Changyue!
-- My first-authored [Tutorial](https://sites.google.com/view/sigir2025-tutorial-dprag/home-page) on RAG has been accepted at SIGIR 2025! 
-- Our Paper [RbFT](https://dl.acm.org/doi/abs/10.1145/3726302.3730078) has been accepted at SIGIR 2025! Congratulations to Yiteng!
-- My first-authored Long Paper [JuDGE](https://dl.acm.org/doi/abs/10.1145/3726302.3730295) has been accepted at SIGIR 2025! 
-- My first-authored Long Paper [Parametric RAG](https://dl.acm.org/doi/abs/10.1145/3726302.3729957) has been accepted at SIGIR 2025! 
-- My first-authored Long Paper [DRAD](https://dl.acm.org/doi/10.1145/3673791.3698403) has been accepted at SIGIR-AP 2024! 
-- My first-authored Long Paper [STARD](https://aclanthology.org/2024.findings-emnlp.625/) has been accepted at EMNLP 2024! 
 - **Our paper “Scaling Laws for Dense Retrieval” received the SIGIR Best Paper Award!**
 - **My first-authored paper "DRAGIN" has been selected for an Oral presentation at ACL! (Top 2.6% in submissions, top 6.8% in accepted papers)**
-- My first-authored Long Paper [DRAGIN](https://aclanthology.org/2024.acl-long.702/) has been accepted at ACL 2024 Main Conference! 
-- My first-authored Long Paper [MIND](https://aclanthology.org/2024.findings-acl.854/) has been accepted at Findings of ACL 2024! 
 - My first-authored Long Paper [Wikiformer](https://ojs.aaai.org/index.php/AAAI/article/view/29869) has been accepted at AAAI 2024!
 - Our team participated in COLIEE 2023 and won the championship! Here is the link to our Technical Report: https://arxiv.org/abs/2304.12650
 - We participated in the WSDM Cup 2023 and won silver medals in two tasks! Here is the news report: https://www.cs.tsinghua.edu.cn/info/1088/5286.htm
-
-
-
-
 
 
 
